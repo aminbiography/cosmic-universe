@@ -1,0 +1,180 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* Theme colors and shared animation-speed variable. */
+:root {
+  color-scheme: dark;
+  --orbit-speed: 1;
+  --text: #eaf1ff;
+  --muted: #8794ad;
+}
+* { box-sizing: border-box; }
+html, /* Deep-space page background and base typography. */
+body { width: 100%; min-height: 100%; margin: 0; }
+body {
+  min-height: 100vh;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 48%, #101b38 0%, #080d1d 43%, #03050d 100%);
+  color: var(--text);
+  font-family: Inter, system-ui, sans-serif;
+}
+/* Full-viewport canvas behind the Solar System. */
+#starfield { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+/* Main page layout. */
+.universe { position: relative; z-index: 1; min-height: 100vh; display: flex; flex-direction: column; }
+.topbar { position: relative; padding: 24px 32px 0; text-align: center; }
+.desktop-settings-button {
+  position: absolute; top: 22px; right: 28px;
+  display: inline-flex; align-items: center; gap: 8px;
+  border: 1px solid #ffffff24; border-radius: 999px;
+  padding: 10px 15px; background: #111d34d9; color: #eaf1ff;
+  font-size: 12px; letter-spacing: .02em;
+}
+.desktop-settings-button span { font-size: 15px; }
+.settings-heading {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: 12px; color: #9ba9c2; font-size: 9px; font-weight: 700;
+  letter-spacing: .16em;
+}
+.settings-close { width: 25px; height: 25px; padding: 0; font-size: 18px; line-height: 1; }
+.brand { display: flex; align-items: center; justify-content: center; gap: 10px; font-size: clamp(14px, 1.6vmin, 18px); font-weight: 700; letter-spacing: .28em; }
+.brand-mark { color: #f8c66b; font-size: 19px; }
+.subtitle { margin-top: 8px; color: var(--muted); font-size: clamp(13px, 1.4vmin, 16px); letter-spacing: .04em; }
+/* Centers the orbital scene in the available viewport. */
+.scene { flex: 1; min-height: 0; display: grid; place-items: center; overflow: visible; }
+/* Coordinate area for the Sun and planetary orbits. */
+.solar-system {
+  --system-size: min(94vmin, 1120px);
+  position: relative;
+  width: var(--system-size);
+  height: var(--system-size);
+  flex: none;
+  transform: translateY(-1%);
+}
+/* Sun styling: gradients and shadows create its luminous appearance. */
+.sun {
+  position: absolute; z-index: 3; left: 50%; top: 50%;
+  width: clamp(76px, 10vmin, 112px); height: clamp(76px, 10vmin, 112px);
+  transform: translate(-50%, -50%); border-radius: 50%;
+  background: radial-gradient(circle at 34% 30%, #fff7c1 0 5%, #ffd66b 18%, #ff9d32 52%, #d84b18 82%, #7f1e16 100%);
+  box-shadow: 0 0 18px 7px #ffb34788, 0 0 58px 20px #ff7b2e55, 0 0 115px 35px #ffb34722;
+}
+.sun-label { position: absolute; top: calc(100% + 12px); left: 50%; transform: translateX(-50%); color: #ffd28a; font-size: clamp(11px, 1.3vmin, 15px); letter-spacing: .18em; }
+/* Shared orbit track and revolution animation. */
+.orbit {
+  position: absolute; left: 50%; top: 50%; border: 1px solid rgba(164, 190, 235, .17);
+  border-radius: 50%; transform: translate(-50%, -50%);
+  animation: orbit-spin calc(var(--duration) / var(--orbit-speed)) linear infinite;
+}
+/* Individual orbit sizes and revolution durations. */
+.orbit-mercury { width: 13%; height: 13%; --duration: 5s; }
+.orbit-venus { width: 21%; height: 21%; --duration: 8s; }
+.orbit-earth { width: 30%; height: 30%; --duration: 12s; }
+.orbit-mars { width: 39%; height: 39%; --duration: 18s; }
+.orbit-jupiter { width: 53%; height: 53%; --duration: 30s; }
+.orbit-saturn { width: 66%; height: 66%; --duration: 42s; }
+.orbit-uranus { width: 78%; height: 78%; --duration: 56s; }
+.orbit-neptune { width: 91%; height: 91%; --duration: 72s; }
+/* Shared spherical planet positioning and shading. */
+.planet {
+  position: absolute; left: 50%; top: 0; transform: translate(-50%, -50%);
+  border-radius: 50%; box-shadow: inset -7px -4px 10px #0009, inset 3px 3px 7px #ffffff55;
+}
+/* Planet name labels. */
+.planet-label {
+  position: absolute; left: 50%; top: calc(100% + 9px); transform: translateX(-50%);
+  color: #d5def1; font-size: clamp(12px, 1.45vmin, 16px); font-weight: 600; white-space: nowrap;
+  text-shadow: 0 1px 5px #000; letter-spacing: .03em;
+}
+
+/* Place the inner-planet labels beside their planets so Mercury and Venus
+   are easy to identify without confusing their closely spaced orbits. */
+.mercury .planet-label,
+.venus .planet-label {
+  left: calc(100% + 10px);
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 3px 7px;
+  border: 1px solid rgba(210, 225, 255, 0.18);
+  border-radius: 999px;
+  background: rgba(5, 10, 24, 0.78);
+  font-size: clamp(11px, 1.25vmin, 14px);
+}
+/* Individual planet surface colors, sizes, and details. */
+.mercury { width: 13px; height: 13px; background: radial-gradient(circle at 30% 28%, #e4d6bd, #82776c 65%, #39353b); }
+.venus { width: 20px; height: 20px; background: radial-gradient(circle at 30% 25%, #fff0bc, #d99b52 55%, #75412d); }
+.earth {
+  width: 31px; height: 31px;
+  background:
+    radial-gradient(ellipse at 28% 34%, #78c66b 0 14%, transparent 15%),
+    radial-gradient(ellipse at 67% 64%, #9bcf74 0 13%, transparent 14%),
+    radial-gradient(circle at 35% 28%, #9de7ff 0 8%, #2388d7 42%, #063c83 78%, #031b45 100%);
+  box-shadow: 0 0 10px #4aaaff99, inset -5px -3px 7px #00152c;
+}
+/* Moon orbit positioned around Earth. */
+.moon-orbit {
+  position: absolute; width: 66px; height: 66px; left: 50%; top: 50%;
+  border: 1px solid rgba(220, 230, 255, .28); border-radius: 50%;
+  transform: translate(-50%, -50%);
+  animation: moon-spin 3.5s linear infinite;
+}
+.moon {
+  position: absolute; width: 9px; height: 9px; top: -4px; left: 50%;
+  border-radius: 50%; transform: translateX(-50%);
+  background: radial-gradient(circle at 30% 25%, #fff, #b9bdc7 55%, #626b7c);
+  box-shadow: 0 0 5px #dce6ff88;
+}
+.mars { width: 22px; height: 22px; background: radial-gradient(circle at 30% 25%, #ffc18b, #d65d37 58%, #692a28); }
+.jupiter { width: 48px; height: 48px; background: repeating-linear-gradient(0deg, #b9784d 0 4px, #e4c49b 4px 8px, #8d543c 8px 11px); }
+.jupiter::after { content: ''; position: absolute; width: 11px; height: 6px; right: 8px; top: 25px; border-radius: 50%; background: #a64d35; }
+.saturn { width: 43px; height: 43px; background: repeating-linear-gradient(0deg, #e9d3a4 0 5px, #b18a61 5px 8px); }
+/* Saturn's ring styling. */
+.saturn-rings { position: absolute; width: 74px; height: 24px; left: 50%; top: 50%; transform: translate(-50%, -50%) rotate(-18deg); border: 6px solid #d6bd91; border-left-color: #8c765e; border-right-color: #f0dcb1; border-radius: 50%; }
+.uranus { width: 32px; height: 32px; background: radial-gradient(circle at 30% 25%, #d5ffff, #75cbd2 60%, #327e9b); }
+.neptune { width: 31px; height: 31px; background: radial-gradient(circle at 30% 25%, #8bbaff, #2862cb 60%, #10265e); }
+/* Orbital and lunar rotation keyframes. */
+@keyframes orbit-spin { from { transform: translate(-50%, -50%) rotate(0deg); } to { transform: translate(-50%, -50%) rotate(360deg); } }
+@keyframes moon-spin { from { transform: translate(-50%, -50%) rotate(0deg); } to { transform: translate(-50%, -50%) rotate(360deg); } }
+/* Settings panel and control layout. */
+.controls {
+  width: min(760px, calc(100% - 32px)); margin: 0 auto 18px; padding: 13px 18px;
+  border: 1px solid #ffffff17; border-radius: 16px; background: #0b1224ef;
+  backdrop-filter: blur(12px);
+}
+/* Desktop settings popover behavior. */
+@media (min-width: 601px) {
+  .controls { display: none; position: absolute; z-index: 5; top: 76px; right: 28px; width: min(360px, calc(100% - 56px)); margin: 0; box-shadow: 0 18px 55px #0008; }
+  .controls.settings-visible { display: block; }
+}
+.control-buttons { display: flex; justify-content: center; gap: 9px; }
+button { border: 1px solid #ffffff24; border-radius: 999px; background: #17233d; color: #eaf1ff; padding: 8px 13px; font: inherit; font-size: 11px; cursor: pointer; transition: background .2s, border-color .2s; }
+button:hover, button[aria-pressed="true"] { background: #263b61; border-color: #84aef0; }
+button span { margin-left: 4px; }
+.speed-control { display: flex; align-items: center; justify-content: center; gap: 12px; margin-top: 12px; color: #9ba9c2; font-size: 9px; letter-spacing: .12em; }
+input[type="range"] { width: min(180px, 35vw); accent-color: #8bbaff; }
+output { min-width: 32px; color: #eaf1ff; letter-spacing: 0; font-size: 10px; }
+.note { margin: 10px 0 0; text-align: center; color: #65728c; font-size: 9px; }
+.paused .orbit, .paused .moon-orbit { animation-play-state: paused; }
+.hide-labels .planet-label, .hide-labels .sun-label { opacity: 0; }
+.planet-label, .sun-label { transition: opacity .2s; }
+/* Mobile layout adjustments. */
+@media (max-width: 600px) {
+  .topbar { padding-top: 18px; }
+  .desktop-settings-button { display: none; }
+  .settings-heading, .settings-close { display: none; }
+  .subtitle { font-size: 10px; }
+  .solar-system { --system-size: min(98vmin, 760px); transform: translateY(-1%); }
+  .controls { margin-bottom: 10px; padding: 11px 10px; }
+  .note { font-size: 8px; }
+}
+/* Compact layout for shorter browser windows. */
+@media (max-height: 650px) {
+  .topbar { padding-top: 10px; }
+  .solar-system { --system-size: min(82vmin, 900px); }
+  .controls { margin-bottom: 8px; padding: 8px 12px; }
+  .speed-control { margin-top: 7px; }
+  .note { margin-top: 5px; }
+}
+/* Accessibility: reduce motion when requested by the visitor. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; }
+}
