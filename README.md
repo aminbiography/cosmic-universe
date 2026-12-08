@@ -1,7 +1,7 @@
 <p align="center">
 
-<img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-18-skyblue?style=for-the-badge&labelColor=green" alt="aminbiography | Repository No. 18">
-<img src="https://img.shields.io/badge/Development-Study--Based%20%26%20AI--Assisted-purple?style=for-the-badge&labelColor=green" alt="Study-Based & AI-Assisted Development">
+<img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-19-skyblue?style=for-the-badge&labelColor=green" alt="aminbiography | Repository No. 19">
+<img src="https://img.shields.io/badge/Development-Study--Based%20%26%20AI--Assisted-purple?style=for-the-badge&labelColor=green" alt="Study-Based & AI-Assisted">
 </p>
 
 <p align="center">
@@ -10,21 +10,20 @@ An animated cosmic visualization of the Solar System, featuring the Sun,
 eight planets, Earth's Moon, distant stars, and galaxies.
 </p>
 
-------------------------------------------------------------------------
+---
 
 # Cosmic Universe | Explore the Solar System
 
 **Live URL:** <https://aminbiography.github.io/cosmic-universe/>
 
-**Repository:**
-[aminbiography/cosmic-universe](https://github.com/aminbiography/cosmic-universe)
+---
 
 <p align="center">
 
 <img src="https://raw.githubusercontent.com/aminbiography/cosmic-universe/refs/heads/main/COSMIC-UNIVERSE-AND-THE-SOLAR-SYSTEM.jpg" alt="Cosmic Universe and the Solar System Project Preview" width="100%">
 </p>
 
-------------------------------------------------------------------------
+---
 
 ## Project Overview
 
@@ -34,7 +33,7 @@ cosmic environment. Built with HTML5, CSS3, and JavaScript, it combines
 celestial visuals, orbital movement, and responsive interface elements.
 
 The Solar System scene features the Sun and the eight planets— Mercury,
-Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune---along with
+Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune-along with
 Earth's Moon. Planet labels help identify the celestial bodies, while
 animated orbits and movement create a dynamic presentation.
 
@@ -43,12 +42,12 @@ add depth to the scene. Settings controls and responsive styling support
 desktop and mobile viewing.
 
 The project has evolved through multiple development stages, from an
-initial cosmic-universe concept in 2024 to an expanded Solar System
+initial cosmic-universe concept in 2024, 2025 to an expanded Solar System
 experience in 2026.
 
 **Developed with AI Assistance.**
 
-------------------------------------------------------------------------
+---
 
 ## Features & Functionality
 
@@ -93,9 +92,11 @@ experience in 2026.
 - Includes explanatory comments in HTML, CSS, and JavaScript.
 - Documents the project structure and setup in this README.
 
-------------------------------------------------------------------------
+---
 
 ## Technologies & Tools
+
+---
 
   -----------------------------------------------------------------------
   Technology                          Application
@@ -119,9 +120,8 @@ experience in 2026.
                                       repository hosting
 
   GitHub Pages                        Static website deployment
-  -----------------------------------------------------------------------
 
-------------------------------------------------------------------------
+---
 
 ## Project Information
 
@@ -172,6 +172,7 @@ cosmic-universe/
 ├── index.html
 ├── script.js
 └── style.css
+```
 
 ### File Descriptions
 
@@ -197,7 +198,8 @@ cosmic-universe/
   `style.css`                                  Page styling, responsive layout,
                                                celestial visuals, and CSS
                                                animations.
-  --------------------------------------------------------------------------------
+
+---
 
 ------------------------------------------------------------------------
 
@@ -213,11 +215,13 @@ cosmic-universe/
 
 ``` bash
 git clone https://github.com/aminbiography/cosmic-universe.git
+```
 
 ### 2. Navigate to the Project Directory
 
 ``` bash
 cd cosmic-universe
+```
 
 ### 3. Run the Project
 
@@ -226,12 +230,13 @@ Code Live Server or run:
 
 ``` bash
 python -m http.server 8000
+```
 
 ### 4. Open the Application
 
 Visit `http://localhost:8000` in your browser.
 
-------------------------------------------------------------------------
+---
 
 ## Learning Objectives
 
@@ -244,7 +249,7 @@ shadows, and glow effects. - Building browser-based visualizations. -
 Organizing and documenting a multi-file web project. - Using GitHub for
 version control and website publishing.
 
-------------------------------------------------------------------------
+---
 
 ## Important Notes & Limitations
 
@@ -272,7 +277,7 @@ The project is a visual web experience. Its documented features do not
 imply live astronomical data feeds or real-time planetary position
 calculations.
 
-------------------------------------------------------------------------
+---
 
 ## Project Resources & References
 
@@ -292,9 +297,8 @@ calculations.
   CSS File                            [style.css](https://github.com/aminbiography/cosmic-universe/blob/main/style.css)
 
   JavaScript File                     [script.js](https://github.com/aminbiography/cosmic-universe/blob/main/script.js)
-  ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-------------------------------------------------------------------------
+---
 
 ## Development & Future Opportunities
 
@@ -308,7 +312,7 @@ accessibility and reduced-motion support. - Additional celestial
 objects, such as dwarf planets, asteroids, and comets. - Further
 responsive and performance optimizations.
 
-------------------------------------------------------------------------
+---
 
 ## About the Project
 
@@ -317,11 +321,11 @@ HTML, CSS, and JavaScript can create an animated representation of the
 Solar System and its surrounding cosmic environment.
 
 Its development reflects an iterative process: an initial cosmic visual
-concept in 2024 and an expanded Solar System experience in 2026. It
+concept in 2024, 2025 and an expanded Solar System experience in 2026. It
 brings together visual design, animation, responsive web development,
 and AI-assisted coding as part of a continuing learning journey.
 
-------------------------------------------------------------------------
+---
 
 ## Author
 
@@ -334,7 +338,7 @@ and AI-assisted coding as part of a continuing learning journey.
 <strong>Explore · Discover · Imagine · Learn</strong>
 </p>
 
-------------------------------------------------------------------------
+---
 
 #CosmicUniverse #SolarSystem #Astronomy #Space #Planets #HTML5 #CSS3
 #JavaScript #WebDevelopment #CSSAnimation #Canvas #GitHubPages
