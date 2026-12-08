@@ -1,136 +1,341 @@
-# Cosmic Universe – Animated Space Visualization
+<p align="center">
 
-A creative **Cosmic Universe** visualization built with HTML5 and CSS3. The project creates an animated space environment featuring a starry background, twinkling stars, rotating galaxies, and an Earth-like object.
+<img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-18-skyblue?style=for-the-badge&labelColor=green" alt="aminbiography | Repository No. 18">
+<img src="https://img.shields.io/badge/Development-Study--Based%20%26%20AI--Assisted-purple?style=for-the-badge&labelColor=green" alt="Study-Based & AI-Assisted Development">
+</p>
 
-The design combines CSS animations, gradients, shadows, and layered visual elements to create an immersive cosmic atmosphere.
+<p align="center">
 
-## Live Demo
+An animated cosmic visualization of the Solar System, featuring the Sun,
+eight planets, Earth's Moon, distant stars, and galaxies.
+</p>
 
-[View Cosmic Universe](https://aminbiography.github.io/cosmic-universe/)
+------------------------------------------------------------------------
+
+# Cosmic Universe | Explore the Solar System
+
+**Live URL:** <https://aminbiography.github.io/cosmic-universe/>
+
+**Repository:**
+[aminbiography/cosmic-universe](https://github.com/aminbiography/cosmic-universe)
+
+<p align="center">
+
+<img src="https://raw.githubusercontent.com/aminbiography/cosmic-universe/refs/heads/main/COSMIC-UNIVERSE-AND-THE-SOLAR-SYSTEM.jpg" alt="Cosmic Universe and the Solar System Project Preview" width="100%">
+</p>
+
+------------------------------------------------------------------------
 
 ## Project Overview
 
-Cosmic Universe is a front-end visual design project that represents a simplified cosmic environment through animated HTML elements and CSS styling.
+**Cosmic Universe** is a browser-based visual experience that presents
+an animated representation of the Solar System within a star-filled
+cosmic environment. Built with HTML5, CSS3, and JavaScript, it combines
+celestial visuals, orbital movement, and responsive interface elements.
 
-It features a dark space background, moving stars, spinning galaxy elements, and a rotating Earth-like circular object. The visual composition can be used as a creative website background, landing page concept, or portfolio section.
+The Solar System scene features the Sun and the eight planets— Mercury,
+Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune---along with
+Earth's Moon. Planet labels help identify the celestial bodies, while
+animated orbits and movement create a dynamic presentation.
 
-## Project Objective
+The surrounding environment includes stars and distant galaxy effects to
+add depth to the scene. Settings controls and responsive styling support
+desktop and mobile viewing.
 
-The objective of this project is to explore how HTML and CSS can create immersive space-themed visual experiences through layered elements, gradients, positioning, and continuous animations.
+The project has evolved through multiple development stages, from an
+initial cosmic-universe concept in 2024 to an expanded Solar System
+experience in 2026.
 
-## Features
+**Developed with AI Assistance.**
 
-- **Animated Starry Background:** A full-screen cosmic background with a moving star effect.
-- **Twinkling Stars:** Circular and pentagon-shaped stars with changing opacity.
-- **Rotating Galaxies:** Multiple galaxy elements with continuous rotation animations.
-- **Earth-Like Object:** A circular element styled with layered radial gradients to represent oceans and landmasses.
-- **CSS Keyframe Animations:** Continuous movement and rotation for the background, stars, galaxies, and Earth-like object.
-- **Responsive Layout:** Viewport-based styling designed to adapt to different screen sizes.
-- **Cosmic Visual Effects:** Dark backgrounds, gradients, and shadows create depth and atmosphere.
+------------------------------------------------------------------------
 
-## Technologies Used
+## Features & Functionality
 
-- HTML5
-- CSS3
-- CSS Keyframes
-- CSS Gradients
-- CSS Flexbox
-- CSS Positioning
-- CSS Clip Path
+### Solar System Visualization
 
-## Project Structure
+- Presents the Sun and all eight planets in one animated scene.
+- Includes Earth's Moon alongside the Earth.
+- Uses orbital paths to organize the planetary system.
+- Animates planetary movement to create a dynamic presentation.
 
-```text
+### Planet Labels
+
+- Displays names beside the planets.
+- Positions labels to distinguish closely spaced inner planets.
+- Keeps labels associated with their respective moving planets.
+
+### Cosmic Background
+
+- Creates a star-filled space environment.
+- Includes twinkling and decorative star effects.
+- Adds distant galaxy visuals for depth.
+- Uses layered visual effects, gradients, and glow treatments.
+
+### Animation & Visual Effects
+
+- Combines orbital movement with celestial rotation and background
+    animation.
+- Uses lighting, shadows, and glow effects to give celestial objects
+    visual depth.
+- Creates an immersive space-themed presentation.
+
+### Responsive Interface
+
+- Adapts the visualization for desktop and mobile screens.
+- Provides settings access on desktop and mobile layouts.
+- Uses responsive sizing and positioning for different screen sizes.
+
+### Code Organization
+
+- Separates the main page, styling, and JavaScript behavior into
+    individual files.
+- Includes explanatory comments in HTML, CSS, and JavaScript.
+- Documents the project structure and setup in this README.
+
+------------------------------------------------------------------------
+
+## Technologies & Tools
+
+  -----------------------------------------------------------------------
+  Technology                          Application
+  ----------------------------------- -----------------------------------
+  HTML5                               Page structure and celestial object
+                                      markup
+
+  CSS3                                Layout, styling, orbital
+                                      presentation, and animations
+
+  JavaScript (ES6)                    Interactive behavior and dynamic
+                                      visual effects
+
+  CSS Animations                      Planetary motion, rotation, and
+                                      visual transitions
+
+  HTML Canvas                         JavaScript-rendered background
+                                      effects, including distant galaxies
+
+  Git & GitHub                        Source-code version control and
+                                      repository hosting
+
+  GitHub Pages                        Static website deployment
+  -----------------------------------------------------------------------
+
+------------------------------------------------------------------------
+
+## Project Information
+
+  -----------------------------------------------------------------------------------------------------------------------
+  Attribute                           Details
+  ----------------------------------- -----------------------------------------------------------------------------------
+  Project Name                        Cosmic Universe
+
+  Project Type                        Animated Solar System & Cosmic Visualization
+
+  Development Timeline                v1 --- 2024 \| v2 --- 2026
+
+  Development Approach                Study-Based & AI-Assisted
+
+  Markup Language                     HTML5
+
+  Styling                             CSS3
+
+  Programming Language                JavaScript
+
+  Main HTML File                      `index.html`
+
+  Versioned HTML File                 `index-v1-v2.html`
+
+  CSS File                            `style.css`
+
+  JavaScript File                     `script.js`
+
+  Project Preview                     `COSMIC-UNIVERSE-AND-THE-SOLAR-SYSTEM.jpg`
+
+  Deployment Platform                 GitHub Pages
+
+  Repository                          [aminbiography/cosmic-universe](https://github.com/aminbiography/cosmic-universe)
+
+  Maintained By                       Mohammad Aminul Islam
+  -----------------------------------------------------------------------------------------------------------------------
+
+------------------------------------------------------------------------
+
+## Repository Structure
+
+``` text
 cosmic-universe/
 │
+├── COSMIC-UNIVERSE-AND-THE-SOLAR-SYSTEM.jpg
+├── README.md
+├── index-v1-v2.html
 ├── index.html
-└── README.md
-```
+├── script.js
+└── style.css
+
+### File Descriptions
+
+  --------------------------------------------------------------------------------
+  File                                         Description
+  -------------------------------------------- -----------------------------------
+  `COSMIC-UNIVERSE-AND-THE-SOLAR-SYSTEM.jpg`   Project preview image used in this
+                                               README.
+
+  `README.md`                                  Project overview, features,
+                                               technologies, and setup
+                                               instructions.
+
+  `index-v1-v2.html`                           Versioned HTML implementation
+                                               retained in the repository.
+
+  `index.html`                                 Main HTML entry point for the web
+                                               experience.
+
+  `script.js`                                  JavaScript functionality and
+                                               dynamic visual effects.
+
+  `style.css`                                  Page styling, responsive layout,
+                                               celestial visuals, and CSS
+                                               animations.
+  --------------------------------------------------------------------------------
+
+------------------------------------------------------------------------
 
 ## Getting Started
 
+### Prerequisites
+
+- A modern web browser.
+- Git (optional, for cloning the repository).
+- A code editor such as Visual Studio Code.
+
 ### 1. Clone the Repository
 
-```bash
+``` bash
 git clone https://github.com/aminbiography/cosmic-universe.git
-```
 
 ### 2. Navigate to the Project Directory
 
-```bash
+``` bash
 cd cosmic-universe
-```
 
-### 3. Open the Project
+### 3. Run the Project
 
-Open `index.html` in your preferred web browser.
+Open `index.html` in a modern browser. Alternatively, use Visual Studio
+Code Live Server or run:
 
-No build process or package installation is required for the current HTML and CSS implementation.
+``` bash
+python -m http.server 8000
 
-## CSS Animation Concepts
+### 4. Open the Application
 
-The project uses CSS keyframe animations to create its visual effects:
+Visit `http://localhost:8000` in your browser.
 
-| Animation | Purpose |
-|---|---|
-| `starryBackground` | Creates movement in the cosmic background |
-| `twinkling` | Produces a fading and glowing star effect |
-| `rotateGalaxy` | Rotates galaxy elements continuously |
-| `rotateAnimation` | Rotates the Earth-like object through a full 360-degree cycle |
+------------------------------------------------------------------------
 
-## Customization
+## Learning Objectives
 
-You can customize the visual appearance by modifying the HTML and CSS:
+This project provides practical experience with: - Structuring web pages
+using HTML5. - Styling visual scenes with CSS3. - Creating responsive
+layouts for different screen sizes. - Using CSS animations for
+continuous motion and visual effects. - Using JavaScript to manage
+dynamic visual elements. - Working with layered backgrounds, gradients,
+shadows, and glow effects. - Building browser-based visualizations. -
+Organizing and documenting a multi-file web project. - Using GitHub for
+version control and website publishing.
 
-- Adjust star positions, sizes, and density.
-- Change galaxy placement, dimensions, and rotation speed.
-- Modify gradient colors for the Earth-like object.
-- Customize background textures and visual effects.
-- Change animation duration and timing.
-- Adapt the design for landing pages, portfolio sections, or other creative interfaces.
+------------------------------------------------------------------------
 
-## Potential Extensions
+## Important Notes & Limitations
 
-The existing project provides a visual foundation that could be extended with additional functionality, such as:
+### Illustrative Visualization
 
-- Interactive zooming and navigation.
-- Real astronomical images and star maps.
-- NASA or ESA data integration.
-- Planetary and orbital visualizations.
-- Additional celestial objects and cosmic events.
-- Celestial coordinate-based mapping.
+The Solar System is presented as a visual and educational illustration.
+Planet sizes, orbital distances, positions, and animation speeds are
+adapted for on-screen presentation and should not be interpreted as
+scientifically accurate scale measurements.
 
-These are potential enhancements, not features currently implemented in the project.
+### Animation
 
-## Project Limitations
+The movement and rotation effects create a visual impression of
+celestial motion. They are not a precise astronomical or orbital
+mechanics simulation.
 
-This is an HTML and CSS visual simulation. It does not currently integrate live astronomical datasets, scientific measurement systems, real planetary coordinates, or interactive space-navigation controls. The visual elements are artistic representations rather than scientifically accurate astronomical models.
+### Browser Compatibility
+
+Use a modern browser with support for current HTML, CSS, and JavaScript
+features. Rendering performance may vary by device and browser.
+
+### External Data
+
+The project is a visual web experience. Its documented features do not
+imply live astronomical data feeds or real-time planetary position
+calculations.
+
+------------------------------------------------------------------------
+
+## Project Resources & References
+
+  ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Resource                            Link
+  ----------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  GitHub Repository                   [Cosmic Universe](https://github.com/aminbiography/cosmic-universe)
+
+  Live Application                    [Cosmic Universe --- GitHub Pages](https://aminbiography.github.io/cosmic-universe/)
+
+  Project Preview Image               [COSMIC-UNIVERSE-AND-THE-SOLAR-SYSTEM.jpg](https://raw.githubusercontent.com/aminbiography/cosmic-universe/refs/heads/main/COSMIC-UNIVERSE-AND-THE-SOLAR-SYSTEM.jpg)
+
+  Main HTML File                      [index.html](https://github.com/aminbiography/cosmic-universe/blob/main/index.html)
+
+  Versioned HTML File                 [index-v1-v2.html](https://github.com/aminbiography/cosmic-universe/blob/main/index-v1-v2.html)
+
+  CSS File                            [style.css](https://github.com/aminbiography/cosmic-universe/blob/main/style.css)
+
+  JavaScript File                     [script.js](https://github.com/aminbiography/cosmic-universe/blob/main/script.js)
+  ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+------------------------------------------------------------------------
+
+## Development & Future Opportunities
+
+Potential future enhancements include: - More detailed planetary
+textures and surface appearances. - Planet information panels with
+educational facts. - Interactive planet selection and focused views. -
+Zoom and pan controls. - Adjustable animation speed and display
+settings. - More detailed Moon and planetary satellite visualizations. -
+Optional real-time astronomical data integration. - Improved
+accessibility and reduced-motion support. - Additional celestial
+objects, such as dwarf planets, asteroids, and comets. - Further
+responsive and performance optimizations.
+
+------------------------------------------------------------------------
+
+## About the Project
+
+**Cosmic Universe** is a creative web development project exploring how
+HTML, CSS, and JavaScript can create an animated representation of the
+Solar System and its surrounding cosmic environment.
+
+Its development reflects an iterative process: an initial cosmic visual
+concept in 2024 and an expanded Solar System experience in 2026. It
+brings together visual design, animation, responsive web development,
+and AI-assisted coding as part of a continuing learning journey.
+
+------------------------------------------------------------------------
 
 ## Author
 
 **Mohammad Aminul Islam**
 
-- GitHub: [aminbiography](https://github.com/aminbiography/)
+- **GitHub:** [@aminbiography](https://github.com/aminbiography)
 
-## License
+<p align="center">
 
-This project is licensed under the MIT License.
+<strong>Explore · Discover · Imagine · Learn</strong>
+</p>
 
-Copyright (c) 2026 Mohammad Aminul Islam
+------------------------------------------------------------------------
 
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-
----
-
-#CosmicUniverse #Universe #Cosmos #SpaceVisualization #SpaceAnimation #CSSAnimation #HTML5 #CSS3 #AnimatedBackground #StarrySky #TwinklingStars #GalaxyAnimation #RotatingGalaxy #EarthVisualization #PlanetVisualization #Astronomy #Astrophysics #SpaceDesign #WebDesign #FrontendDevelopment #CreativeCoding #WebDevelopment #MohammadAminulIslam
-
----
-
-
-### Deep-Space Background
-
-The animated canvas background includes twinkling stars and subtle distant spiral-galaxy illustrations behind the Solar System.
+#CosmicUniverse #SolarSystem #Astronomy #Space #Planets #HTML5 #CSS3
+#JavaScript #WebDevelopment #CSSAnimation #Canvas #GitHubPages
+#AIAssisted #aminbiography #MohammadAminulIslam
