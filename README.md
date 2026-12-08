@@ -1,10 +1,8 @@
-<p align="center">  
+git status
+git add .
+git commit -m "Update project files"
+git push origin main<p align="center">
   <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-19-skyblue?style=for-the-badge&labelColor=green" alt="aminbiography | Repository No. 19">
-  <img src="https://img.shields.io/badge/Development-Study--Based%20Development-purple?style=for-the-badge&labelColor=green" alt="Study-Based Development">
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-19-blue?style=for-the-badge&labelColor=green" alt="aminbiography | Repository No. 19">
 
   <img src="https://img.shields.io/badge/Development-Study--Based%20%26%20AI--Assisted-purple?style=for-the-badge&labelColor=green" alt="Study-Based & AI-Assisted">
 </p>
