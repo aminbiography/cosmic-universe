@@ -267,7 +267,7 @@ The project represents a continuing journey of coding, learning, experimentation
 - **GitHub:** [@aminbiography](https://github.com/aminbiography)
 
 <p align="center">
-  <strong>Explore · Discover · Imagine · Learn</strong>
+  <strong>Explore · Imagine · Discover</strong>
 </p>
 
 ---
