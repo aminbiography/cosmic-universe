@@ -1,3 +1,8 @@
+<p align="center">  
+  <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-19-skyblue?style=for-the-badge&labelColor=green" alt="aminbiography | Repository No. 19">
+  <img src="https://img.shields.io/badge/Development-Study--Based%20Development-purple?style=for-the-badge&labelColor=green" alt="Study-Based Development">
+</p>
+
 <p align="center">
   <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-19-blue?style=for-the-badge&labelColor=green" alt="aminbiography | Repository No. 19">
 
@@ -6,12 +11,6 @@
 
 <p align="center">
   An animated cosmic visualization of the Solar System, featuring the Sun, eight planets, Earth's Moon, distant stars, and galaxies.
-</p>
-
-
-<p align="center">  
-  <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-16-skyblue?style=for-the-badge&labelColor=green" alt="aminbiography | Repository No. 16">
-  <img src="https://img.shields.io/badge/Development-Study--Based%20Development-purple?style=for-the-badge&labelColor=green" alt="Study-Based Development">
 </p>
 
 ---
