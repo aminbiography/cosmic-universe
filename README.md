@@ -1,6 +1,5 @@
 <p align="center">
   <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-19-blue?style=for-the-badge&labelColor=green" alt="aminbiography | Repository No. 19">
-  
   <img src="https://img.shields.io/badge/Development-Study--Based%20%26%20AI--Assisted-purple?style=for-the-badge&labelColor=green" alt="Study-Based & AI-Assisted">
 </p>
 
@@ -34,7 +33,9 @@ The project provides a visual framework for exploring cosmic concepts such as pl
 
 Astronomical images, scientific datasets, research papers, and other visual references can support further investigation, helping users connect conceptual models with established observations. The project encourages interdisciplinary exploration, technical experimentation, scientific curiosity, and the use of digital visualization as a complementary resource for academic study and research.
 
-### Animation
+---
+
+## Animation
 
 The movement and rotation effects create a visual impression of celestial motion. They are not a precise astronomical or orbital mechanics simulation.
 
