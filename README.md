@@ -25,13 +25,17 @@
 
 **Cosmic Universe** is a browser-based visual experience that presents an animated representation of the Solar System within a star-filled cosmic environment. Built with HTML5, CSS3, and JavaScript, it combines celestial visuals, orbital movement, and responsive interface elements.
 
-The Solar System scene features the Sun and the eight planets—Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune—along with Earth's Moon. Planet labels help identify the celestial bodies, while animated orbits and movement create a dynamic presentation.
+The Solar System scene features the Sun and the eight planets-Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune-along with Earth's Moon. Planet labels help identify the celestial bodies, while animated orbits and movement create a dynamic presentation.
 
-The surrounding environment includes stars and distant galaxy effects to add depth to the scene. Settings controls and responsive styling support desktop and mobile viewing.
+This project offers an opportunity for researchers, academics, and professionals in science and technology to explore the intersection of programming, astronomy, and astrophysics through an interactive cosmic visualization. By examining its HTML, CSS, and JavaScript structure, they can explore how coding techniques bring celestial objects, planetary orbits, animations, and interactive elements to life.
 
-The project has evolved through multiple development stages, from an initial cosmic-universe concept in 2024 and 2025 to an expanded Solar System experience in 2026.
+The project provides a visual framework for exploring cosmic concepts such as planetary motion, gravity, stellar systems, galaxies, and the large-scale structure of the universe. Relevant astrophysical theories, scientific publications, and observational data can provide research context for these visual representations.
 
-**Developed with AI Assistance.**
+Astronomical images, scientific datasets, research papers, and other visual references can support further investigation, helping users connect conceptual models with established observations. The project encourages interdisciplinary exploration, technical experimentation, scientific curiosity, and the use of digital visualization as a complementary resource for academic study and research.
+
+### Animation
+
+The movement and rotation effects create a visual impression of celestial motion. They are not a precise astronomical or orbital mechanics simulation.
 
 ---
 
@@ -44,30 +48,7 @@ The project has evolved through multiple development stages, from an initial cos
 - Uses orbital paths to organize the planetary system.
 - Animates planetary movement to create a dynamic presentation.
 
-### Planet Labels
-
-- Displays names beside the planets.
-- Positions labels to distinguish closely spaced inner planets.
-- Keeps labels associated with their respective moving planets.
-
-### Cosmic Background
-
-- Creates a star-filled space environment.
-- Includes twinkling and decorative star effects.
-- Adds distant galaxy visuals for depth.
-- Uses layered visual effects, gradients, and glow treatments.
-
-### Animation & Visual Effects
-
-- Combines orbital movement with celestial rotation and background animation.
-- Uses lighting, shadows, and glow effects to give celestial objects visual depth.
-- Creates an immersive space-themed presentation.
-
-### Responsive Interface
-
-- Adapts the visualization for desktop and mobile screens.
-- Provides settings access on desktop and mobile layouts.
-- Uses responsive sizing and positioning for different screen sizes.
+---
 
 ### Code Organization
 
@@ -173,78 +154,11 @@ Visit `http://localhost:8000` in your browser.
 
 ---
 
-## Learning Objectives
-
-This project provides practical experience with:
-
-- Structuring web pages using HTML5.
-- Styling visual scenes with CSS3.
-- Creating responsive layouts for different screen sizes.
-- Using CSS animations for continuous motion and visual effects.
-- Using JavaScript to manage dynamic visual elements.
-- Working with layered backgrounds, gradients, shadows, and glow effects.
-- Building browser-based visualizations.
-- Organizing and documenting a multi-file web project.
-- Using GitHub for version control and website publishing.
-
----
-
-## Important Notes & Limitations
-
-### Illustrative Visualization
-
-The Solar System is presented as a visual and educational illustration. Planet sizes, orbital distances, positions, and animation speeds are adapted for on-screen presentation and should not be interpreted as scientifically accurate scale measurements.
-
-### Animation
-
-The movement and rotation effects create a visual impression of celestial motion. They are not a precise astronomical or orbital mechanics simulation.
-
-### Browser Compatibility
-
-Use a modern browser with support for current HTML, CSS, and JavaScript features. Rendering performance may vary by device and browser.
-
-### External Data
-
-The project is a visual web experience. Its documented features do not imply live astronomical data feeds or real-time planetary position calculations.
-
----
-
-## Project Resources & References
-
-| Resource | Link |
-|---|---|
-| GitHub Repository | [Cosmic Universe](https://github.com/aminbiography/cosmic-universe) |
-| Live Application | [Cosmic Universe — GitHub Pages](https://aminbiography.github.io/cosmic-universe/) |
-| Project Preview Image | [COSMIC-UNIVERSE-AND-THE-SOLAR-SYSTEM.jpg](https://raw.githubusercontent.com/aminbiography/cosmic-universe/refs/heads/main/COSMIC-UNIVERSE-AND-THE-SOLAR-SYSTEM.jpg) |
-| Main HTML File | [index.html](https://github.com/aminbiography/cosmic-universe/blob/main/index.html) |
-| Versioned HTML File | [index-v1-v2.html](https://github.com/aminbiography/cosmic-universe/blob/main/index-v1-v2.html) |
-| CSS File | [style.css](https://github.com/aminbiography/cosmic-universe/blob/main/style.css) |
-| JavaScript File | [script.js](https://github.com/aminbiography/cosmic-universe/blob/main/script.js) |
-
----
-
-## Development & Future Opportunities
-
-Potential future enhancements include:
-
-- More detailed planetary textures and surface appearances.
-- Planet information panels with educational facts.
-- Interactive planet selection and focused views.
-- Zoom and pan controls.
-- Adjustable animation speed and display settings.
-- More detailed Moon and planetary satellite visualizations.
-- Optional real-time astronomical data integration.
-- Improved accessibility and reduced-motion support.
-- Additional celestial objects, such as dwarf planets, asteroids, and comets.
-- Further responsive and performance optimizations.
-
----
-
 ## About the Project
 
 **Cosmic Universe** is a creative web development project exploring how HTML, CSS, and JavaScript can create an animated representation of the Solar System and its surrounding cosmic environment.
 
-Its development reflects an iterative process: an initial cosmic visual concept in 2024 and 2025, followed by an expanded Solar System experience in 2026. It brings together visual design, animation, responsive web development, and AI-assisted coding as part of a continuing learning journey.
+Its development reflects an iterative process: an initial cosmic visual concept in 2024 and 2025, followed by an expanded Solar System experience in 2026. It brings together visual design, animation, responsive web development, and AI-assisted coding as part of a continuing coding journey.
 
 ---
 
@@ -260,4 +174,4 @@ Its development reflects an iterative process: an initial cosmic visual concept 
 
 ---
 
-#CosmicUniverse #SolarSystem #Astronomy #Space #Planets #HTML5 #CSS3 #JavaScript #WebDevelopment #CSSAnimation #Canvas #GitHubPages #AIAssisted #aminbiography #MohammadAminulIslam
+#CosmicUniverse #SolarSystem #AstroPhysics #Astronomy #Space #Planets #HTML5 #CSS3 #JavaScript #WebDevelopment #CSSAnimation #Canvas #GitHubPages #AIAssisted #aminbiography #MohammadAminulIslam
