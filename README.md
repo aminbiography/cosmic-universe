@@ -1,5 +1,6 @@
  <p align="center">
-  <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-19-87CEEB?style=for-the-badge&labelColor=green" alt="aminbiography | Repository No. 19">
+  <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-19-skyblue?style=for-the-badge&labelColor=green" alt="aminbiography | Repository No. 19">
+  
   <img src="https://img.shields.io/badge/Development-Study--Based%20%26%20AI--Assisted-purple?style=for-the-badge&labelColor=green" alt="Study-Based & AI-Assisted">
 </p>
 
@@ -31,6 +32,8 @@ From a development perspective, the project demonstrates the practical applicati
 
 From an academic perspective, the project provides a visual resource for exploring astronomy and astrophysics. Planetary arrangements, orbital movement, celestial structures, and cosmic environments offer visual references that complement scientific reading, independent study, and research-oriented investigation.
 
+---
+
 ## Development & Technical Exploration
 
 The project demonstrates how an animated cosmic environment can be developed using standard front-end technologies.
@@ -44,6 +47,8 @@ The project demonstrates how an animated cosmic environment can be developed usi
 The separated HTML, CSS, and JavaScript files provide a practical reference for examining code organization, visual implementation, animation behavior, and the relationship between different front-end technologies.
 
 The development process also demonstrates how AI assistance can complement programming research, implementation, experimentation, and iterative refinement.
+
+---
 
 ## Academic Exploration & Research Context
 
@@ -61,6 +66,8 @@ Areas of exploration include:
 Scientific publications, astronomical observations, research papers, datasets, and authoritative visual references can provide additional context for these subjects. Researchers, academics, and professionals in science and technology can use the visualization as a complementary resource when exploring how astronomical information can be communicated through interactive digital media.
 
 The project encourages interdisciplinary exploration across programming, astronomy, astrophysics, and scientific visualization.
+
+---
 
 ## Animation & Scientific Representation
 
