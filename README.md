@@ -78,7 +78,6 @@ The movement and rotation effects create a visual impression of celestial motion
 |---|---|
 | Project Name | Cosmic Universe |
 | Project Type | Animated Solar System & Cosmic Visualization |
-| Development Timeline | v1 — 2024 \| v2 — 2026 |
 | Development Approach | Study-Based & AI-Assisted |
 | Markup Language | HTML5 |
 | Styling | CSS3 |
