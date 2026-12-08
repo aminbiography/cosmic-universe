@@ -1,11 +1,10 @@
-<p align="center">
-  <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-19-skyblue?style=for-the-badge&labelColor=green" alt="aminbiography | Repository No. 19">
-
+ <p align="center">
+  <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-19-87CEEB?style=for-the-badge&labelColor=green" alt="aminbiography | Repository No. 19">
   <img src="https://img.shields.io/badge/Development-Study--Based%20%26%20AI--Assisted-purple?style=for-the-badge&labelColor=green" alt="Study-Based & AI-Assisted">
 </p>
 
 <p align="center">
-  An animated cosmic visualization of the Solar System, featuring the Sun, eight planets, Earth's Moon, distant stars, and galaxies.
+  An interactive cosmic visualization combining web development, astronomical visualization, and the exploration of our Solar System.
 </p>
 
 ---
@@ -24,21 +23,52 @@
 
 ## Project Overview
 
-**Cosmic Universe** is a browser-based visual experience that presents an animated representation of the Solar System within a star-filled cosmic environment. Built with HTML5, CSS3, and JavaScript, it combines celestial visuals, orbital movement, and responsive interface elements.
+**Cosmic Universe** is a browser-based interactive visualization that brings together web development, astronomical visualization, and the exploration of the Solar System. Built with HTML5, CSS3, and JavaScript, it demonstrates how programming, visual design, animation, and responsive interface techniques can represent celestial environments through a web application.
 
-The Solar System scene features the Sun and the eight planets-Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune-along with Earth's Moon. Planet labels help identify the celestial bodies, while animated orbits and movement create a dynamic presentation.
+The visualization features the Sun and the eight planets—Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune—along with Earth's Moon. Planet labels, animated orbital paths, celestial movement, stars, and distant galaxy effects contribute to an engaging cosmic presentation.
 
-This project offers an opportunity for researchers, academics, and professionals in science and technology to explore the intersection of programming, astronomy, and astrophysics through an interactive cosmic visualization. By examining its HTML, CSS, and JavaScript structure, they can explore how coding techniques bring celestial objects, planetary orbits, animations, and interactive elements to life.
+From a development perspective, the project demonstrates the practical application of web technologies, including structured HTML elements, CSS-based visual effects, JavaScript functionality, animation techniques, and responsive styling. Its modular file organization also provides an opportunity to examine how different technologies work together to create an interactive experience.
 
-The project provides a visual framework for exploring cosmic concepts such as planetary motion, gravity, stellar systems, galaxies, and the large-scale structure of the universe. Relevant astrophysical theories, scientific publications, and observational data can provide research context for these visual representations.
+From an academic perspective, the project provides a visual resource for exploring astronomy and astrophysics. Planetary arrangements, orbital movement, celestial structures, and cosmic environments offer visual references that complement scientific reading, independent study, and research-oriented investigation.
 
-Astronomical images, scientific datasets, research papers, and other visual references can support further investigation, helping users connect conceptual models with established observations. The project encourages interdisciplinary exploration, technical experimentation, scientific curiosity, and the use of digital visualization as a complementary resource for academic study and research.
+## Development & Technical Exploration
 
----
+The project demonstrates how an animated cosmic environment can be developed using standard front-end technologies.
 
-## Animation
+- **HTML5:** Structures the application and organizes celestial elements.
+- **CSS3:** Defines the visual environment, planetary appearance, layout, and animation effects.
+- **JavaScript:** Supports interactive functionality and dynamic visual behavior.
+- **CSS Animations:** Creates movement, rotation, and visual transitions.
+- **HTML Canvas:** Supports programmatically generated background effects, including distant galaxies.
 
-The movement and rotation effects create a visual impression of celestial motion. They are not a precise astronomical or orbital mechanics simulation.
+The separated HTML, CSS, and JavaScript files provide a practical reference for examining code organization, visual implementation, animation behavior, and the relationship between different front-end technologies.
+
+The development process also demonstrates how AI assistance can complement programming research, implementation, experimentation, and iterative refinement.
+
+## Academic Exploration & Research Context
+
+Cosmic Universe provides an interactive visual reference for exploring subjects associated with astronomy, astrophysics, and the broader study of the universe.
+
+Areas of exploration include:
+
+- **Planetary Science:** The characteristics, classification, and arrangement of planets within the Solar System.
+- **Orbital Dynamics:** Planetary movement, orbital paths, and the role of gravity in celestial motion.
+- **Earth–Moon System:** The relationship between Earth and its natural satellite.
+- **Stellar Astronomy:** The study of stars, stellar systems, and their physical properties.
+- **Galactic Astronomy:** The structure, appearance, and distribution of galaxies.
+- **Cosmology:** The structure, development, and evolution of the universe.
+
+Scientific publications, astronomical observations, research papers, datasets, and authoritative visual references can provide additional context for these subjects. Researchers, academics, and professionals in science and technology can use the visualization as a complementary resource when exploring how astronomical information can be communicated through interactive digital media.
+
+The project encourages interdisciplinary exploration across programming, astronomy, astrophysics, and scientific visualization.
+
+## Animation & Scientific Representation
+
+The animation and rotation effects provide an engaging visual representation of celestial motion and planetary arrangements, supporting the visual exploration of the Solar System.
+
+Planetary sizes, orbital distances, movement speeds, and spatial arrangements are presented through illustrative visual proportions to create an accessible cosmic experience. These visual representations complement the study of astronomy and astrophysics by providing an interactive perspective on celestial structures and motion.
+
+From a development perspective, these effects demonstrate CSS animations, positioning, visual layering, and JavaScript-based rendering. From an academic perspective, they offer visual references for examining planetary systems and the scientific principles associated with celestial movement.
 
 ---
 
@@ -46,32 +76,75 @@ The movement and rotation effects create a visual impression of celestial motion
 
 ### Solar System Visualization
 
-- Presents the Sun and all eight planets in one animated scene.
+- Presents the Sun and all eight planets in an animated scene.
 - Includes Earth's Moon alongside the Earth.
 - Uses orbital paths to organize the planetary system.
 - Animates planetary movement to create a dynamic presentation.
 
----
+**Development perspective:** Demonstrates the use of HTML elements, CSS positioning, orbital layouts, and animation techniques to construct a coordinated celestial environment.
 
-### Code Organization
+**Academic perspective:** Provides a visual reference for identifying Solar System bodies and exploring planetary arrangements and orbital dynamics.
+
+### Planet Labels
+
+- Displays names to help identify planets and celestial bodies.
+- Positions labels to improve readability within the Solar System scene.
+
+**Development perspective:** Demonstrates interface labeling, element positioning, typography, and visual hierarchy.
+
+**Academic perspective:** Supports celestial object identification and provides a convenient visual reference when studying the planets.
+
+### Cosmic Background
+
+- Uses a star-filled background to establish a deep-space environment.
+- Includes distant galaxy effects to add visual depth to the scene.
+
+**Development perspective:** Demonstrates layered backgrounds and programmatically generated visual effects.
+
+**Academic perspective:** Provides a visual setting for exploring stars, galaxies, and the wider cosmic environment.
+
+### Animation & Visual Effects
+
+- Uses CSS animations for planetary movement and rotation.
+- Combines layered visual elements to create an animated cosmic presentation.
+- Uses JavaScript-rendered background effects, including distant galaxies.
+
+**Development perspective:** Illustrates animation timing, transformations, rendering techniques, and dynamic visual composition.
+
+**Academic perspective:** Supports visual exploration of motion, rotation, and celestial arrangements.
+
+### Responsive Interface & Settings
+
+- Supports desktop and mobile viewing through responsive styling.
+- Includes settings controls for the viewing experience.
+
+**Development perspective:** Demonstrates responsive interface design, adaptable layouts, and interactive controls.
+
+**Academic perspective:** Makes the visualization accessible across different viewing environments for study, demonstration, and presentation.
+
+### Code Organization & Documentation
 
 - Separates the main page, styling, and JavaScript behavior into individual files.
 - Includes explanatory comments in HTML, CSS, and JavaScript.
-- Documents the project structure and setup in this README.
+- Documents the project structure, technologies, and setup instructions.
+
+**Development perspective:** Provides a reference for source-code organization, maintainability, and front-end implementation.
+
+**Academic perspective:** Supports technical examination, independent study, and exploration of the relationship between programming and scientific visualization.
 
 ---
 
 ## Technologies & Tools
 
-| Technology | Application |
-|---|---|
-| HTML5 | Page structure and celestial object markup |
-| CSS3 | Layout, styling, orbital presentation, and animations |
-| JavaScript (ES6) | Interactive behavior and dynamic visual effects |
-| CSS Animations | Planetary motion, rotation, and visual transitions |
-| HTML Canvas | JavaScript-rendered background effects, including distant galaxies |
-| Git & GitHub | Source-code version control and repository hosting |
-| GitHub Pages | Static website deployment |
+| Technology | Development Application | Academic & Research Relevance |
+|---|---|---|
+| HTML5 | Page structure and celestial object markup | Organizing visual representations of astronomical subjects |
+| CSS3 | Layout, styling, and visual presentation | Communicating celestial structures through digital design |
+| JavaScript (ES6) | Interactive behavior and dynamic effects | Exploring programmatic visualization and interactive models |
+| CSS Animations | Planetary movement and visual transitions | Illustrating celestial motion through animation |
+| HTML Canvas | Programmatically generated background effects | Exploring digital rendering of cosmic environments |
+| Git & GitHub | Source-code version control and repository hosting | Supporting collaboration and project documentation |
+| GitHub Pages | Static website deployment | Making the visualization accessible for academic demonstration |
 
 ---
 
@@ -82,6 +155,7 @@ The movement and rotation effects create a visual impression of celestial motion
 | Project Name | Cosmic Universe |
 | Project Type | Animated Solar System & Cosmic Visualization |
 | Development Approach | Study-Based & AI-Assisted |
+| Academic Domain | Astronomy, Astrophysics & Scientific Visualization |
 | Markup Language | HTML5 |
 | Styling | CSS3 |
 | Programming Language | JavaScript |
@@ -93,6 +167,7 @@ The movement and rotation effects create a visual impression of celestial motion
 | Deployment Platform | GitHub Pages |
 | Repository | [aminbiography/cosmic-universe](https://github.com/aminbiography/cosmic-universe) |
 | Maintained By | Mohammad Aminul Islam |
+| Development Timeline | Initial concept: 2024–2025; expanded experience: 2026 |
 
 ---
 
@@ -144,7 +219,7 @@ cd cosmic-universe
 
 ### 3. Run the Project
 
-Open `index.html` in a modern browser. Alternatively, use Visual Studio Code Live Server or run:
+Open `index.html` in a modern browser. Alternatively, use Visual Studio Code Live Server or start a local server with Python:
 
 ```bash
 python -m http.server 8000
@@ -152,15 +227,29 @@ python -m http.server 8000
 
 ### 4. Open the Application
 
-Visit `http://localhost:8000` in your browser.
+Visit [http://localhost:8000](http://localhost:8000) in your browser.
+
+---
+
+## Development Journey
+
+**Cosmic Universe** reflects an iterative development process that began with an initial cosmic-universe concept in 2024 and 2025 and progressed into an expanded Solar System experience in 2026.
+
+The development journey combines front-end programming, visual experimentation, animation, interface refinement, and AI-assisted implementation. Each stage contributes to the project's evolution as a practical web development experience.
+
+Alongside its technical development, the project maintains an academic connection with astronomy and astrophysics through its subject matter, visual references, and opportunities for further scientific exploration.
 
 ---
 
 ## About the Project
 
-**Cosmic Universe** is a creative web development project exploring how HTML, CSS, and JavaScript can create an animated representation of the Solar System and its surrounding cosmic environment.
+Cosmic Universe brings together two complementary areas of interest: **web technology development** and **the exploration of the universe**.
 
-Its development reflects an iterative process: an initial cosmic visual concept in 2024 and 2025, followed by an expanded Solar System experience in 2026. It brings together visual design, animation, responsive web development, and AI-assisted coding as part of a continuing coding journey.
+As a development project, it demonstrates how HTML, CSS, and JavaScript can be combined to create an interactive and animated digital experience.
+
+As an academic and research-oriented visualization, it provides a visual resource for exploring celestial objects, planetary systems, astronomical subjects, and the use of digital media to communicate scientific information.
+
+The project represents a continuing journey of coding, learning, experimentation, and exploration—connecting technology with scientific curiosity about the cosmos.
 
 ---
 
@@ -176,4 +265,4 @@ Its development reflects an iterative process: an initial cosmic visual concept 
 
 ---
 
-#CosmicUniverse #SolarSystem #AstroPhysics #Astronomy #Space #Planets #HTML5 #CSS3 #JavaScript #WebDevelopment #CSSAnimation #Canvas #GitHubPages #AIAssisted #aminbiography #MohammadAminulIslam
+#CosmicUniverse #SolarSystem #AstroPhysics #Astronomy #Space #Planets #HTML5 #CSS3 #JavaScript #WebDevelopment #ScientificVisualization #CSSAnimation #Canvas #GitHubPages #AIAssisted #aminbiography #MohammadAminulIslam
